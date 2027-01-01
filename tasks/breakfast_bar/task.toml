@@ -1,0 +1,12 @@
+[task]
+id = "breakfast_bar"
+name = "Lay out toast and cereal at the breakfast bar"
+version = "1.0.0"
+station = "franka"
+time_limit_s = 900
+
+[images]
+goals = ["goal"]
+
+[submission]
+evaluation = "261230-181437-breakfast_bar-eval-codex-ff053985a374"
