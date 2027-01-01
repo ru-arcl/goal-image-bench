@@ -1,0 +1,12 @@
+[task]
+id = "coffee_table"
+name = "Arrange bottles and controls on the coffee table"
+version = "1.0.0"
+station = "franka"
+time_limit_s = 900
+
+[images]
+goals = ["goal"]
+
+[submission]
+evaluation = "261230-180047-coffee_table-eval-codex-94508f083e9c"
