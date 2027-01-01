@@ -1,0 +1,12 @@
+[task]
+id = "homework_desk"
+name = "Set up a homework desk with a clock and calculator"
+version = "1.0.0"
+station = "franka"
+time_limit_s = 900
+
+[images]
+goals = ["goal"]
+
+[submission]
+evaluation = "261230-180024-homework_desk-eval-codex-6aa324b0f5d3"
