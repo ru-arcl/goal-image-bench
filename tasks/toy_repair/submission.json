@@ -1,0 +1,121 @@
+{
+  "task": "toy_repair",
+  "version": "1.0.0",
+  "station": "franka",
+  "goals": [
+    "goal"
+  ],
+  "wrist_protection": {
+    "limit_n": 50.0,
+    "history_ms": 100,
+    "sample_ms": 2,
+    "overload_samples": 10,
+    "settle_ticks": 125,
+    "tolerance_rad": 0.06,
+    "scope": "whole_embodiment",
+    "gripper": "hold_measured"
+  },
+  "task_sha256": "79932b875e802adac53f416949ac657ee531132e9e55619b5d42d288202965db",
+  "simulator_sha256": "2625d15d4ab7ea4b4be47136627d067181c6627bec2ba526ab91c5823b6997a2",
+  "platform_sha256": "d39d963543ecc3d4bcd6c7c45e3d2671d96993f33340fcef74a574ab7342d626",
+  "protocol": "gib.deployment.v2",
+  "simulator": "newton",
+  "renderer": "IsaacSimRTX",
+  "engines": {
+    "newton": "1.9.0",
+    "usd-core": "26.11",
+    "mujoco-core": "4.1.0",
+    "warp-lang": "1.20.1",
+    "renderer": {
+      "isaacsim": "5.0.0.0",
+      "warp-lang": "1.8.1"
+    }
+  },
+  "time_limit_s": 900,
+  "schema": "gib.submission.v3",
+  "reference": [
+    1.0,
+    1.0
+  ],
+  "partial": {
+    "initial": 0.0,
+    "progress": 0.5,
+    "tick": 17200
+  },
+  "evaluation": {
+    "task": "toy_repair",
+    "version": "1.0.0",
+    "station": "franka",
+    "goals": [
+      "goal"
+    ],
+    "wrist_protection": {
+      "limit_n": 50.0,
+      "history_ms": 100,
+      "sample_ms": 2,
+      "overload_samples": 10,
+      "settle_ticks": 125,
+      "tolerance_rad": 0.06,
+      "scope": "whole_embodiment",
+      "gripper": "hold_measured"
+    },
+    "task_sha256": "79932b875e802adac53f416949ac657ee531132e9e55619b5d42d288202965db",
+    "simulator_sha256": "2625d15d4ab7ea4b4be47136627d067181c6627bec2ba526ab91c5823b6997a2",
+    "platform_sha256": "d39d963543ecc3d4bcd6c7c45e3d2671d96993f33340fcef74a574ab7342d626",
+    "protocol": "gib.deployment.v2",
+    "simulator": "newton",
+    "renderer": "IsaacSimRTX",
+    "engines": {
+      "newton": "1.9.0",
+      "usd-core": "26.11",
+      "mujoco-core": "4.1.0",
+      "warp-lang": "1.20.1",
+      "renderer": {
+        "isaacsim": "5.0.0.0",
+        "warp-lang": "1.8.1"
+      }
+    },
+    "time_limit_s": 900,
+    "valid": true,
+    "custom_provider": false,
+    "model": "gpt-6.3-astra",
+    "agent": "codex",
+    "effort": "high",
+    "label": "Astra-6.3 High x Codex",
+    "fast": false,
+    "service_tier": null,
+    "timing": {
+      "online_ns": 814708625737,
+      "reference_ns": 820316394271,
+      "extra_ns": 5607768534,
+      "script_ns": 6050827039,
+      "script_count": 14
+    },
+    "script_budget_ns": 18000000000,
+    "progress": 0.9,
+    "eligible": true,
+    "schema": "gib.evaluation.v1",
+    "id": "261230-040048-toy_repair-eval-codex-e4b8b12b252f",
+    "git_commit": "1682f68fb355cbffd7d1ed9af05c4069ce7417cb",
+    "version_cli": "codex-cli 0.180.0",
+    "sha256": {
+      "entry.json": "eb1e9d2cbf0bb5395070880700dd7ac9b3669f1abf03da2d42c45458a00e9889",
+      "verification.json": "25ea8461686664c9f68969966bbff5052f2f66c46d2bcf7ed60a4596e23627d3",
+      "trace/permissions.json": "4c959794bba64eca11da0b0ba16cfb340c1de11c968f3ab7626d6af0786e9962",
+      "trace/invocation.json": "35bef4d91e211e9b68582ddf730f6c41f1de19b873a3b18eaff27c999b4120f5",
+      "trace/decisions.json": "f2fe59b99100fbd756bf4e0aec2457079ffa53e9f8ad7324bdd063fea1fe1063",
+      "trace/target_costs.json": "b1ea2e06f7eb802080b3532a5688376a1fa9274685acc4bd2afd4a2776274687",
+      "trace/robot_tools.json": "18a581aa0ea4471178bb5924c6a09ff9f0b5d3ecd71d1d2a1b1101d1e3635b21",
+      "trace/interface.json": "57ab50c40c02bfccdbeb5c53b45f6c086fa3b571394b820cf2311ee31d90b6f2",
+      "script_audit.json": "224fa0b69c28ed5ed4b633a1c4e0c05e6cdc904682e546af2bfe7776db896ad2",
+      "timing.json": "e8ae601880d537f6424cf2c3fc1952894d5e01aa9881c5a5a66d52279d7f3f76",
+      "frames.jsonl": "6f09351eae92032895ffd38e821d2d387c4d2aab457dc40397904d4e19bfdfed",
+      "events.jsonl": "89074d4c471db96cd2d8e37b7fe9d8a01b19309df5dadf89cf536efe70e832fd",
+      "goals.json": "c9eaaeef9ea880eebff9dc6135404d3cf65ef20e852083ad91a5bfaf58fd38c7",
+      "score.json": "bb99fffd62b01dba13fc8d48358b6f99a42e0e3c49798e02edfd0705fbae20e1",
+      "video/timeline.jsonl": "619663d87bef24563a851094ade32bb3ac6851d0c421002f24061db00e7f854a",
+      "video/scene.mp4": "5e5a51312aa507704c66a0b08b34e3ef6e05594d6a358f77117bd8dd54559b39"
+    },
+    "run_key": "8a808f518185c5e6b4b3b8d68a0f09f8bd2f565d1b51c78c7411aec013555ca7"
+  }
+}
