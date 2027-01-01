@@ -1,0 +1,12 @@
+[task]
+id = "kitchen_cleanup"
+name = "Set out the kitchen cleaning supplies"
+version = "1.0.0"
+station = "franka"
+time_limit_s = 900
+
+[images]
+goals = ["goal"]
+
+[submission]
+evaluation = "261230-041651-kitchen_cleanup-eval-codex-e7e50b60b822"
