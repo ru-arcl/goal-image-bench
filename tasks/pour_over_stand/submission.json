@@ -1,0 +1,123 @@
+{
+  "task": "pour_over_stand",
+  "version": "1.2.2",
+  "station": "dual_yam",
+  "goals": [
+    "assembled",
+    "joinery"
+  ],
+  "wrist_protection": {
+    "limit_n": 50.0,
+    "history_ms": 100,
+    "sample_ms": 2,
+    "overload_samples": 10,
+    "settle_ticks": 125,
+    "tolerance_rad": 0.06,
+    "scope": "whole_embodiment",
+    "gripper": "hold_measured"
+  },
+  "task_sha256": "bdedeff911cea7c685095e8003e191c83496817bb789ab16d599ea95be20aa05",
+  "simulator_sha256": "733ffa36ef02e2b085b42122416424e3f17e8f3f3bf58aaabc52fba216186d66",
+  "platform_sha256": "5523c27adc55e3f69ff816a40b4d69a5056a49737fe9051a5849344155e34e8b",
+  "protocol": "gib.deployment.v2",
+  "simulator": "newton",
+  "renderer": "IsaacSimRTX",
+  "engines": {
+    "newton": "1.9.0",
+    "usd-core": "26.11",
+    "mujoco-core": "4.1.0",
+    "warp-lang": "1.20.1",
+    "renderer": {
+      "isaacsim": "5.0.0.0",
+      "warp-lang": "1.8.1"
+    }
+  },
+  "time_limit_s": 900,
+  "schema": "gib.submission.v3",
+  "reference": [
+    1.0,
+    1.0
+  ],
+  "partial": {
+    "initial": 0.0,
+    "progress": 0.2,
+    "tick": 8841
+  },
+  "evaluation": {
+    "task": "pour_over_stand",
+    "version": "1.2.2",
+    "station": "dual_yam",
+    "goals": [
+      "assembled",
+      "joinery"
+    ],
+    "wrist_protection": {
+      "limit_n": 50.0,
+      "history_ms": 100,
+      "sample_ms": 2,
+      "overload_samples": 10,
+      "settle_ticks": 125,
+      "tolerance_rad": 0.06,
+      "scope": "whole_embodiment",
+      "gripper": "hold_measured"
+    },
+    "task_sha256": "37de078044c860559a37f19055f266771f9cc17e92327373ec087b6fe005089f",
+    "simulator_sha256": "733ffa36ef02e2b085b42122416424e3f17e8f3f3bf58aaabc52fba216186d66",
+    "platform_sha256": "5523c27adc55e3f69ff816a40b4d69a5056a49737fe9051a5849344155e34e8b",
+    "protocol": "gib.deployment.v2",
+    "simulator": "newton",
+    "renderer": "IsaacSimRTX",
+    "engines": {
+      "newton": "1.9.0",
+      "usd-core": "26.11",
+      "mujoco-core": "4.1.0",
+      "warp-lang": "1.20.1",
+      "renderer": {
+        "isaacsim": "5.0.0.0",
+        "warp-lang": "1.8.1"
+      }
+    },
+    "time_limit_s": 900,
+    "valid": true,
+    "custom_provider": false,
+    "model": "gpt-6.3-astra",
+    "agent": "codex",
+    "effort": "high",
+    "label": "Astra-6.3 High x Codex",
+    "fast": false,
+    "service_tier": null,
+    "timing": {
+      "online_ns": 886855953595,
+      "reference_ns": 887478300775,
+      "extra_ns": 622347180,
+      "script_ns": 736210579,
+      "script_count": 5
+    },
+    "script_budget_ns": 18000000000,
+    "progress": 0.1,
+    "eligible": true,
+    "schema": "gib.evaluation.v1",
+    "id": "261228-155237-pour_over_stand-eval-codex-01f8eaf350a5",
+    "git_commit": "3ee1779bbd06ca627902503927a281de7acb98cd",
+    "version_cli": "codex-cli 0.179.0",
+    "sha256": {
+      "entry.json": "a1643445f9c24ed967db5eabbecc9fd1218b2583ce8ffd984238bd42b85abe09",
+      "verification.json": "3db8ad0d3fd90227d3903001ba7832e92229a3d94ca9a1c380f1ecfcfe811551",
+      "trace/permissions.json": "1f208f79eaa3bf7ae74d0e583d934ab0efe9644af8f57282fe7d1ff8e9ea9cae",
+      "trace/invocation.json": "4eceb737558cf1e8506d904ee9c5fcefbf1503dc0a9b74ea80dee358f3ee0f6b",
+      "trace/decisions.json": "2769dd5300762864320a5d7d560d5e403abf66dc96395c4b13e30ecbed8d53fa",
+      "trace/target_costs.json": "797589f93b23236ee86867b0ddc7b498290fb149142c6cfb5ba86695ea325221",
+      "trace/robot_tools.json": "ca7c3f9730c4c131230721408b29768f0f215ad7252eba2a0cb13897f875317b",
+      "trace/interface.json": "baf58cd7aa07b361a04b37dfb85b4162d6e29faa4443e6192a4688ba04d3046d",
+      "script_audit.json": "f79340357bbd2c5ebfc505a2795a91d9ecd8809aa4e8c0083b8f6e4348664642",
+      "timing.json": "f2b0ccfb15f2749ffc8b3cedf0f6240b17a1a034b2d9aef224c3501723c58eaf",
+      "frames.jsonl": "1e3d9f5498310afd523a67e98c2521214a77135fdbb5da783b450f5b42a0886e",
+      "events.jsonl": "5f83bcab0dc588bdd3371219231f3f72d1036d73f113588beccc7fa7140af17b",
+      "goals.json": "d1e0a51b3613b3a576f8ece00ef49d3359e46da85facbc5e0827eec62ed040c2",
+      "score.json": "4f81dc893fcbc9eb69b9863bb909470e4001e4b172fcc5e48f52a00afe165f31",
+      "video/timeline.jsonl": "2ce042f510bed4e6e71c4662507cd6c90ea31fe8cfa97477407484389a554f96",
+      "video/scene.mp4": "45b76d9c92bdd8ab966e85e73838e16e9d44758d7d5427dfd291b4d984b9ad49"
+    },
+    "run_key": "cf2e74fd79572a20b89081a6584aa0d95ca7a280605c7a009bfd77b3b34c3bc2"
+  }
+}

@@ -1,0 +1,12 @@
+[task]
+id = "pour_over_stand"
+name = "Assemble a pour-over coffee stand"
+version = "1.2.2"
+station = "dual_yam"
+time_limit_s = 900
+
+[images]
+goals = ["assembled", "joinery"]
+
+[submission]
+evaluation = "261228-155237-pour_over_stand-eval-codex-01f8eaf350a5"
