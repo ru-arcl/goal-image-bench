@@ -1,0 +1,12 @@
+[task]
+id = "movie_night"
+name = "Set out snacks and remotes for movie night"
+version = "1.0.0"
+station = "franka"
+time_limit_s = 900
+
+[images]
+goals = ["goal"]
+
+[submission]
+evaluation = "261230-041714-movie_night-eval-codex-00eac0f1d252"
