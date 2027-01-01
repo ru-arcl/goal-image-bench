@@ -1,0 +1,9 @@
+[task]
+id = "twist_cube"
+name = "Turn a mounted cube to match the pictured scramble"
+version = "0.5.0"
+station = "dual_yam"
+time_limit_s = 420
+
+[images]
+goals = ["pattern", "reverse"]
