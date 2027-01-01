@@ -1,0 +1,12 @@
+[task]
+id = "meal_prep"
+name = "Arrange the scale and cutting board for meal prep"
+version = "1.0.0"
+station = "franka"
+time_limit_s = 900
+
+[images]
+goals = ["goal"]
+
+[submission]
+evaluation = "261230-042651-meal_prep-eval-codex-07fecc1dcb82"
